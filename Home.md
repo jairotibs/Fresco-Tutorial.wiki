@@ -115,6 +115,7 @@ PipelineDraweeController controller = (PipelineDraweeController) Fresco.newDrawe
 </span> 
 </code></pre></div>
 
-<img src="">
-<img src="">
-<img src="">
+<img src="http://www.cin.ufpe.br/~jts2/imagens_limiar/In%edcio.png" height="400" width="300">
+<img src="http://www.cin.ufpe.br/~jts2/imagens_limiar/Paris_limiar.png" height="400" width="300">
+<img src="http://www.cin.ufpe.br/~jts2/imagens_limiar/ferrari_limiar.png" height="400" width="300">
+<img src="http://www.cin.ufpe.br/~jts2/imagens_limiar/macaco_limiar.png" height="400" width="300">
